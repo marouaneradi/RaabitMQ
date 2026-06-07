@@ -1,4 +1,4 @@
-# CineStream — Event-driven Cinema Microservices
+# CineStream  Event-driven Cinema Microservices
 
 CineStream is a sample microservices project demonstrating an event-driven architecture for a cinema platform. Services communicate via RabbitMQ and the whole stack is containerized with Docker Compose for local development and testing.
 
